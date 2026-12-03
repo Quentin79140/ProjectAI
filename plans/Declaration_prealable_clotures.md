@@ -32,7 +32,7 @@
 - **Nature des travaux** : clôture
 - **Courte description** (texte à reporter dans le cerfa) :
 
-> Édification de murs de clôture le long des limites ouest, sud et est de la parcelle, sur une longueur totale d'environ 47 m, dans le cadre de la construction d'une maison individuelle. Murs en blocs béton de 20 cm sur semelle en béton armé, d'une hauteur de 1,80 m par rapport au terrain naturel, enduits sur les deux faces (enduit teinte blanc de Noirmoutier), couronnés d'un chaperon [À COMPLÉTER]. Le mur [À COMPLÉTER : côté] est implanté sur la limite séparative, avec l'accord écrit du voisin joint au dossier ; le mur [À COMPLÉTER : côté] est implanté en retrait, entièrement sur la parcelle. Un portail de 1,50 m [À COMPLÉTER : de largeur ou de hauteur, et emplacement] est prévu. Sans modification du terrain naturel.
+> Édification de murs de clôture le long des limites ouest, sud et est de la parcelle, sur une longueur totale d'environ 54 m, dans le cadre de la construction d'une maison individuelle. Murs en blocs béton de 20 cm sur semelle en béton armé, d'une hauteur de 1,80 m par rapport au terrain naturel, enduits sur les deux faces (enduit teinte blanc de Noirmoutier), couronnés d'un chaperon [À COMPLÉTER]. Le mur [À COMPLÉTER : côté] est implanté sur la limite séparative, avec l'accord écrit du voisin joint au dossier ; le mur [À COMPLÉTER : côté] est implanté en retrait, entièrement sur la parcelle. Un portail de 1,50 m [À COMPLÉTER : de largeur ou de hauteur, et emplacement] est prévu. Sans modification du terrain naturel.
 
 - **Surface de plancher créée** : 0 m² (une clôture ne crée pas de surface)
 - **Emprise au sol créée** : un mur de clôture n'en crée pas en principe (à confirmer avec la mairie selon les règles du PLUi)
@@ -44,9 +44,9 @@
 | Pièce | Contenu | Qui la prépare | État |
 |---|---|---|---|
 | **DP1 : plan de situation** | Situe le terrain dans la commune (extrait de carte ou de cadastre) | Vous, sur cadastre.gouv.fr ou Géoportail, ou moi à partir de l'adresse et de la parcelle | À faire |
-| **DP2 : plan de masse coté** | Vue de dessus de la parcelle : murs, longueurs, épaisseur, hauteur, distance aux limites, nord, échelle, portail | Moi, à partir du PDF du plan de l'architecte | Ébauche existante (`plans/Plan_murs_cloture.pdf`), à refaire à l'échelle |
+| **DP2 : plan de masse coté** | Vue de dessus de la parcelle : murs, longueurs, épaisseur, hauteur, distance aux limites, nord, échelle, portail | Moi | Fait sur le plan du 18/11 (`plans/Plans_murs_cloture.pdf`, pages 1 et 2), à mettre à jour sur la dernière version |
 | **DP3 : plan en coupe** | Seulement si le terrain naturel est modifié (remblai, déblai) | Moi si besoin | Probablement inutile |
-| **DP4 ou DP5 : élévation de la clôture** | Dessin du mur vu de face : hauteur, matériau, enduit, chaperon, portail | Moi, une fois la hauteur et la finition choisies | À faire |
+| **DP4 ou DP5 : élévation de la clôture** | Dessin du mur vu de face : hauteur, matériau, enduit, chaperon, portail | Moi | Fait : coupe type + élévations (`plans/Plans_murs_cloture.pdf`, page 3), chaperon à préciser |
 | **DP6 : insertion paysagère** | Photomontage du mur dans son environnement | Moi, à partir de vos photos | À faire si la mairie la demande (souvent pour une clôture visible depuis la rue) |
 | **DP7 et DP8 : photos** | Une photo proche (le terrain) et une lointaine (le terrain dans la rue ou le paysage), avec leurs angles de prise de vue reportés sur DP1 et DP2 | Vous, sur place | À faire |
 
