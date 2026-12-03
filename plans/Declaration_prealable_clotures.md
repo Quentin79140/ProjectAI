@@ -2,8 +2,8 @@
 
 **Demandeurs** : Quentin TALBOT et Cloé LE GARLANTEZEC
 **Formulaire** : cerfa n° 13703 (déclaration préalable pour une maison individuelle et ses annexes : constructions, travaux, clôtures)
-**Dépôt** : en mairie de la commune du terrain (2 exemplaires papier), ou en ligne sur le guichet numérique des autorisations d'urbanisme de la commune ou de l'agglomération du Bocage Bressuirais si elle en propose un
-**Délai d'instruction** : 1 mois en règle générale (plus si le terrain est dans un périmètre protégé, abords d'un monument historique par exemple)
+**Dépôt** : mairie de Cerizay (2 exemplaires papier), ou en ligne sur le guichet numérique des autorisations d'urbanisme si la commune ou l'agglomération du Bocage Bressuirais en propose un
+**Délai d'instruction** : 1 mois, d'après la page urbanisme de la mairie de Cerizay (plus si le terrain est dans un périmètre protégé, aux abords d'un monument historique par exemple)
 
 > État : brouillon. Les champs `[À COMPLÉTER]` attendent vos informations.
 
@@ -22,8 +22,8 @@
 ### Le terrain
 | Champ | Valeur |
 |---|---|
-| Adresse du terrain | [À COMPLÉTER] |
-| Commune | [À COMPLÉTER] (agglomération du Bocage Bressuirais) |
+| Adresse du terrain | 15 rue de la Fontaine |
+| Commune | 79140 Cerizay (agglomération du Bocage Bressuirais) |
 | Références cadastrales (section + numéro) | [À COMPLÉTER] : figurent sur l'acte de vente, sinon sur cadastre.gouv.fr |
 | Superficie du terrain | [À COMPLÉTER] m² |
 | Zone du PLUi | [À COMPLÉTER] : sur le Géoportail de l'Urbanisme |
@@ -32,7 +32,7 @@
 - **Nature des travaux** : clôture
 - **Courte description** (texte à reporter dans le cerfa) :
 
-> Édification de murs de clôture en limites séparatives ouest, sud et est de la parcelle, sur une longueur totale d'environ 47 m, dans le cadre de la construction d'une maison individuelle. Murs en blocs béton de 20 cm sur semelle en béton armé, hauteur [À COMPLÉTER] m, enduits sur les deux faces dans une teinte [À COMPLÉTER] identique à celle de la maison, couronnés d'un chaperon [À COMPLÉTER]. Sans modification du terrain naturel.
+> Édification de murs de clôture le long des limites ouest, sud et est de la parcelle, sur une longueur totale d'environ 47 m, dans le cadre de la construction d'une maison individuelle. Murs en blocs béton de 20 cm sur semelle en béton armé, d'une hauteur de 1,80 m par rapport au terrain naturel, enduits sur les deux faces (enduit teinte blanc de Noirmoutier), couronnés d'un chaperon [À COMPLÉTER]. Le mur [À COMPLÉTER : côté] est implanté sur la limite séparative, avec l'accord écrit du voisin joint au dossier ; le mur [À COMPLÉTER : côté] est implanté en retrait, entièrement sur la parcelle. Un portail de 1,50 m [À COMPLÉTER : de largeur ou de hauteur, et emplacement] est prévu. Sans modification du terrain naturel.
 
 - **Surface de plancher créée** : 0 m² (une clôture ne crée pas de surface)
 - **Emprise au sol créée** : un mur de clôture n'en crée pas en principe (à confirmer avec la mairie selon les règles du PLUi)
@@ -52,30 +52,28 @@
 
 ---
 
-## 3. Ce qu'il me faut de votre part
+## 3. Informations reçues et restant à fournir
 
-**Informations**
-1. Adresse du terrain et commune
-2. Références cadastrales et superficie de la parcelle
-3. Vos coordonnées pour le formulaire (vous pouvez aussi les saisir directement dans le cerfa)
+**Déjà reçu**
+- Adresse : 15 rue de la Fontaine, 79140 Cerizay
+- Hauteur des murs : 1,80 m
+- Enduit : teinte blanc de Noirmoutier
+- Implantation : un mur sur votre parcelle, un autre sur la limite avec l'accord du voisin
+- Portail : 1,50 m
 
-**Choix pour le mur**
-4. Hauteur du mur (à vérifier dans le PLUi, souvent 1,50 à 2,00 m en limite séparative)
-5. Position : sur la limite (mur mitoyen, accord écrit du voisin nécessaire) ou entièrement chez vous
-6. Finition : teinte de l'enduit, type de chaperon (tuile, béton, alu), ou mur bas surmonté d'un grillage ou de lames
-7. Portail ou portillon : y en a-t-il, où, quelle largeur et quel style ? Les trous laissés au sud de vos lignes orange sont-ils bien des passages voulus ?
+**Encore à fournir**
+1. Références cadastrales (section et numéro) et superficie de la parcelle (acte de vente ou cadastre.gouv.fr)
+2. Vos coordonnées pour le formulaire : date et lieu de naissance, adresse actuelle, téléphone, e-mail
+3. **Quel mur est sur la limite, et lequel est chez vous ?** Il y a trois côtés (ouest, sud, est). Et si le mur ouest est sur la limite, le voisin concerné est bien celui de l'ouest ?
+4. **Portail** : 1,50 m, c'est la largeur ou la hauteur ? Et à quel endroit sur les murs ?
+5. Chaperon : tuile, béton, alu, ou simplement arrondi en enduit ?
+6. Le PDF de la dernière version du plan de l'architecte, et le plan de bornage si vous l'avez
+7. Deux photos du terrain : une de près, une prise depuis la rue
+8. L'accord écrit du voisin pour le mur mitoyen (je peux vous préparer le modèle)
 
-**Fichiers**
-8. Le PDF de la dernière version du plan de l'architecte (pour le plan de masse à l'échelle)
-9. Si vous l'avez, le plan de bornage du géomètre
-10. Des photos du terrain : une proche et une prise depuis la rue
-
-**Vérification en mairie** (un appel suffit)
-11. La clôture est-elle bien soumise à déclaration préalable dans votre commune ?
-12. Règles du PLUi pour votre zone : hauteur maximale, mur plein autorisé ou non, teintes
-13. Le terrain est-il dans un périmètre protégé (abords d'un monument historique) ?
-
----
+**À vérifier auprès de la mairie de Cerizay**
+- La hauteur de 1,80 m est-elle autorisée par le PLUi dans votre zone, en limite séparative comme sur la rue ? Les règles ne sont souvent pas les mêmes côté rue.
+- Le terrain est-il aux abords d'un monument historique ?
 
 ## 4. À savoir
 
